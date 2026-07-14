@@ -1,0 +1,12 @@
+{
+  "domain": "stern_insider",
+  "name": "Stern Insider Connected Leaderboard",
+  "codeowners": ["@bdeakin"],
+  "config_flow": true,
+  "documentation": "https://github.com/bdeakin/stern-insider-ha",
+  "integration_type": "device",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/bdeakin/stern-insider-ha/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

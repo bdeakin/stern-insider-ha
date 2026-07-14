@@ -1,0 +1,52 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Stern Insider Connected Leaderboard",
+        "description": "Paste a public Stern leaderboard kiosk URL (for example https://sternlb.com/fj6gwr6?portrait).",
+        "data": {
+          "url": "Leaderboard URL",
+          "name": "Name"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "That URL is not a valid Stern kiosk / sternlb.com leaderboard link.",
+      "cannot_connect": "Could not reach or read the leaderboard. Check the URL and try again.",
+      "unknown": "Unexpected error while validating the leaderboard URL."
+    },
+    "abort": {
+      "already_configured": "This leaderboard suite is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Leaderboard options",
+        "data": {
+          "scan_interval": "Update interval (seconds)",
+          "max_scores": "Scores to keep in attributes (per game)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "leaderboard_name": {
+        "name": "Leaderboard"
+      },
+      "location": {
+        "name": "Location"
+      },
+      "title_count": {
+        "name": "Games"
+      },
+      "top_score": {
+        "name": "{game} Top Score"
+      },
+      "top_player": {
+        "name": "{game} Top Player"
+      }
+    }
+  }
+}
